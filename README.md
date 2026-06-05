@@ -1,6 +1,6 @@
 # Hi, I'm Camila Aguero 👋
 
-Aspiring Data Analyst with a background in Marketing, Customer Insights, and Data Visualization.
+Data Analytics Fellow at COOP Careers with experience using SQL, BigQuery, Tableau, and Excel to analyze marketing, healthcare, and business datasets.
 
 ## About Me
 
