@@ -28,8 +28,7 @@ Data Analytics Fellow at COOP Careers with experience using SQL, BigQuery, Table
 
 Analyzed Q1 2025 Divvy bike-share data to identify rider behavior patterns and develop membership conversion strategies.
 
-🔗 Project:
-https://github.com/camila-aguero-analyst/Divvy-Marketing-Analytics
+🔗 Case study: [View the Divvy Bikes presentation](https://www.canva.com/design/DAHUpYpqmb4/Bd_qg7ByznVMgwy7qxxRsQ/view?utm_content=DAHUpYpqmb4&utm_campaign=designshare&utm_medium=link&utm_source=viewer)
 
 ## Currently Learning
 
